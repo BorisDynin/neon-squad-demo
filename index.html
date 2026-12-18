@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ЕТАЛОННЕ РІШЕННЯ НА 100 XP (Базова місія 40 XP + Команда 20 XP + Міні-квести 40 XP):
+         Виконані міні-квести:
+           1) 🌗 Темна / Неонова тема (+10 XP)
+           2) ✨ Живі картки (+10 XP)
+           3) 🔗 Міні-Linktree команди (+10 XP)
+           4) 📊 Скіли та бейджі (+15 XP)
+           5) 🎬 Анімація героя (+15 XP)
+         (Сума бонусів обмежена стелею +40 XP → підсумок 100 XP) -->
+    <title>Команда CyberPulse — IT WORLD FCSECS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== БЛОК 1: Неоновий хедер із плаваючим бейджем та анімацією ===== -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">⚡ FCSECS • СВІТ РОЗРОБНИКІВ F2</div>
+            <h1>Команда <span class="neon-text">«CyberPulse»</span></h1>
+            <p class="subtitle">Перетворюємо ідеї на чистий код зі швидкістю світла</p>
+            <a href="#game-section" class="btn">Запустити прототип →</a>
+        </div>
+    </header>
+
+    <!-- ===== БЛОК 2: Про проєкт + Статистика стартапу ===== -->
+    <section id="game-section" class="container">
+        <h2>Про наш проєкт</h2>
+        <div class="card project-card">
+            <div class="terminal-bar" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="terminal-title">guess_number.py — прототип v1.0</span>
+                <span class="terminal-status">● LIVE</span>
+            </div>
+            <div class="project-body">
+                <h3>🔐 Система безпеки «Вгадай число»</h3>
+                <p>Ми розробили алгоритм на Python, який використовує принцип бінарного пошуку. Ділячи діапазон навпіл на кожному кроці, система гарантовано знаходить будь-яке число від 1 до 100 максимум за 7 спроб.</p>
+                <div class="key-box">
+                    <span class="key-prompt">&gt;_ ACCESS KEY:</span>
+                    <code>KEY-F2-774</code>
+                    <span class="cursor" aria-hidden="true"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Бонус-блок (квест «Скіли та бейджі»): міні-статистика команди -->
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="stat-num">7</span>
+                <span class="stat-label">макс. спроб (2⁷ = 128)</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">100%</span>
+                <span class="stat-label">захист QA від багів</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">3</span>
+                <span class="stat-label">розробники у студії</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-num">v1.0</span>
+                <span class="stat-label">статус релізу</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== БЛОК 3: Команда розробників (живі картки + статус + скіли + Linktree) ===== -->
+    <section class="container">
+        <h2>Команда розробників</h2>
+        <div class="team-grid">
+            <!-- Картка 1: Архітектор / Dev -->
+            <div class="member-card">
+                <span class="status-pill"><span class="pulse-dot"></span> Online • Coding</span>
+                <div class="avatar">💻</div>
+                <h3>Олександр Коваленко</h3>
+                <span class="role">Архітектор / Dev</span>
+                <p>Відповідає за логіку Python, JavaScript та архітектуру алгоритмів.</p>
+                <div class="skill">
+                    <div class="skill-head"><span>Python & Логіка</span><span>90%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="links">
+                    <a href="#game-section" class="social-link">GitHub</a>
+                    <a href="#game-section" class="social-link">Проєкт</a>
+                </div>
+            </div>
+
+            <!-- Картка 2: Верстальник / QA -->
+            <div class="member-card">
+                <span class="status-pill"><span class="pulse-dot"></span> Online • Designing</span>
+                <div class="avatar">🔍</div>
+                <h3>Марія Мельник</h3>
+                <span class="role">Верстальник / QA</span>
+                <p>Відповідає за HTML/CSS, дизайн інтерфейсу та тестування багів.</p>
+                <div class="skill">
+                    <div class="skill-head"><span>HTML / CSS & QA</span><span>95%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+                </div>
+                <div class="links">
+                    <a href="#game-section" class="social-link">GitHub</a>
+                    <a href="#game-section" class="social-link">Дизайн</a>
+                </div>
+            </div>
+
+            <!-- Картка 3: Тімлід / Scrum -->
+            <div class="member-card">
+                <span class="status-pill"><span class="pulse-dot"></span> Online • Pitching</span>
+                <div class="avatar">🚀</div>
+                <h3>Дмитро Бондаренко</h3>
+                <span class="role">Тімлід / Scrum</span>
+                <p>Керує GitHub-репозиторієм, планує спринти та захищає реліз.</p>
+                <div class="skill">
+                    <div class="skill-head"><span>Git & Scrum</span><span>88%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+                </div>
+                <div class="links">
+                    <a href="#game-section" class="social-link">GitHub</a>
+                    <a href="#game-section" class="social-link">Презентація</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Створено в межах ІТ-школи FCSECS «IT WORLD» • 2026</p>
+    </footer>
+</body>
+</html>
